@@ -4116,3 +4116,4 @@ run_started_kst,run_finished_kst,region,zcode,pages,total_count,rows_saved,statu
 2026-11-29T22:15:49+09:00,2026-11-29T22:17:07+09:00,gumi,47,3,23537,458,ok,
 2026-11-29T22:24:11+09:00,2026-11-29T22:27:04+09:00,gumi,47,0,0,0,fail,page 1 실패: HTTP Error 503: Service Unavailable
 2026-11-29T22:36:03+09:00,2026-11-29T22:37:14+09:00,gumi,47,3,23537,458,ok,
+2026-11-29T22:44:58+09:00,2026-11-29T22:45:31+09:00,gumi,47,3,23537,458,ok,
