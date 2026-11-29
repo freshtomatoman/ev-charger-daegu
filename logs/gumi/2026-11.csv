@@ -4080,3 +4080,4 @@ run_started_kst,run_finished_kst,region,zcode,pages,total_count,rows_saved,statu
 2026-11-29T16:14:51+09:00,2026-11-29T16:15:17+09:00,gumi,47,3,23537,458,ok,
 2026-11-29T16:23:43+09:00,2026-11-29T16:24:50+09:00,gumi,47,3,23537,458,ok,
 2026-11-29T16:35:34+09:00,2026-11-29T16:35:57+09:00,gumi,47,3,23537,458,ok,
+2026-11-29T16:43:42+09:00,2026-11-29T16:46:41+09:00,gumi,47,0,0,0,fail,page 1 실패: The read operation timed out
