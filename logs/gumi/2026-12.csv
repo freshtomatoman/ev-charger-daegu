@@ -4,3 +4,4 @@ run_started_kst,run_finished_kst,region,zcode,pages,total_count,rows_saved,statu
 2026-12-01T00:26:22+09:00,2026-12-01T00:27:23+09:00,gumi,47,3,23555,458,ok,
 2026-12-01T00:35:24+09:00,2026-12-01T00:37:26+09:00,gumi,47,0,0,0,fail,page 1 실패: HTTP Error 504: Gateway Timeout
 2026-12-01T00:45:15+09:00,2026-12-01T00:47:04+09:00,gumi,47,3,23555,458,ok,
+2026-12-01T00:55:26+09:00,2026-12-01T00:56:33+09:00,gumi,47,3,23555,458,ok,
