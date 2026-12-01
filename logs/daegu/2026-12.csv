@@ -133,3 +133,4 @@ run_started_kst,run_finished_kst,region,zcode,pages,total_count,rows_saved,statu
 2026-12-01T21:55:55+09:00,2026-12-01T21:57:19+09:00,daegu,27,3,25654,1744,ok,
 2026-12-01T22:05:55+09:00,2026-12-01T22:08:21+09:00,daegu,27,3,25654,1744,ok,
 2026-12-01T22:15:55+09:00,2026-12-01T22:16:35+09:00,daegu,27,3,25654,1744,ok,
+2026-12-01T22:25:55+09:00,2026-12-01T22:28:31+09:00,daegu,27,1,25654,0,fail,page 2 실패: HTTP Error 503: Service Unavailable
