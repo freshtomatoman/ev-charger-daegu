@@ -145,3 +145,4 @@ run_started_kst,run_finished_kst,region,zcode,pages,total_count,rows_saved,statu
 2026-12-01T23:55:55+09:00,2026-12-01T23:56:27+09:00,daegu,27,0,0,0,fail,page 1 실패: HTTP Error 429: Too Many Requests
 2026-12-02T00:05:55+09:00,2026-12-02T00:07:02+09:00,daegu,27,3,25654,1744,ok,
 2026-12-02T00:15:56+09:00,2026-12-02T00:16:27+09:00,daegu,27,3,25654,1744,ok,
+2026-12-02T00:25:56+09:00,2026-12-02T00:26:22+09:00,daegu,27,3,25654,1744,ok,
