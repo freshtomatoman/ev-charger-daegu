@@ -55,3 +55,4 @@ run_started_kst,run_finished_kst,region,zcode,pages,total_count,rows_saved,statu
 2026-12-01T08:55:19+09:00,2026-12-01T08:55:42+09:00,daegu,27,3,25637,1744,ok,
 2026-12-01T09:05:19+09:00,2026-12-01T09:06:38+09:00,daegu,27,3,25637,1744,ok,
 2026-12-01T09:15:19+09:00,2026-12-01T09:17:39+09:00,daegu,27,2,25637,0,fail,page 3 실패: HTTP Error 504: Gateway Timeout
+2026-12-01T09:25:19+09:00,2026-12-01T09:25:43+09:00,daegu,27,3,25637,1744,ok,
